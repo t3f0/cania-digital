@@ -96,9 +96,10 @@ export default function Hero() {
         <h1
           ref={titleRef}
           className="text-6xl md:text-8xl lg:text-[100px] font-bold text-text-primary leading-[1.05] tracking-tight mb-6"
+          style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "0.35em" }}
         >
           {titleWords.map((word, i) => (
-            <span key={i} className="word inline-block overflow-hidden" style={{ marginRight: "0.35em" }}>
+            <span key={i} className="word overflow-hidden" style={{ display: "inline-block" }}>
               {word}
             </span>
           ))}
