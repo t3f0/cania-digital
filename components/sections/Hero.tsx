@@ -98,7 +98,7 @@ export default function Hero() {
           className="text-6xl md:text-8xl lg:text-[100px] font-bold text-text-primary leading-[1.05] tracking-tight mb-6"
         >
           {titleWords.map((word, i) => (
-            <span key={i} className="word inline-block mr-4 overflow-hidden">
+            <span key={i} className="word inline-block overflow-hidden" style={{ marginRight: "0.35em" }}>
               {word}
             </span>
           ))}
