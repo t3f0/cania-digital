@@ -11,7 +11,7 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-image">
-    <img src="https://images.pexels.com/photos/1029635/pexels-photo-1029635.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="">
+    <img src="assets/images/photos/hero-bg.webp" alt="" width="1920" height="1080" fetchpriority="high">
   </div>
   <div class="hero-content">
     <div class="hero-badge"><span class="dot"></span> Çekmeköy &amp; Çevresi | Doğalgaz Sistemleri</div>
@@ -44,7 +44,7 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
       <?php foreach ($services as $service): ?>
       <div class="service-card reveal">
         <div class="service-card-image">
-          <img src="<?php echo $service['image']; ?>" alt="<?php echo htmlspecialchars($service['title']); ?>">
+          <img src="<?php echo $service['image']; ?>" alt="<?php echo htmlspecialchars($service['title']); ?>" width="800" height="600" loading="lazy">
         </div>
         <div class="service-card-body">
           <div class="service-card-icon"><?php echo icon($service['icon']); ?></div>
@@ -104,7 +104,7 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
         <a href="bakim-bilgileri.php" class="btn btn-outline-dark">Bakım Bilgilerini İncele</a>
       </div>
       <div class="service-detail-image reveal">
-        <img src="https://images.pexels.com/photos/34938442/pexels-photo-34938442/free-photo-of-technician-maintaining-heating-system-in-workshop.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Doğalgaz sistemi bakım çalışması">
+        <img src="assets/images/photos/teknisyen-bakim.webp" alt="Doğalgaz sistemi bakım çalışması" width="800" height="600" loading="lazy">
       </div>
     </div>
   </div>
@@ -118,16 +118,16 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
     </div>
     <div class="gallery-grid" style="grid-template-columns: repeat(4, 1fr);">
       <div class="gallery-item reveal">
-        <img src="https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Doğalgaz iç tesisat çalışması">
+        <img src="assets/images/photos/ic-tesisat.webp" alt="Doğalgaz iç tesisat çalışması" width="800" height="600" loading="lazy">
       </div>
       <div class="gallery-item reveal">
-        <img src="https://images.pexels.com/photos/29226620/pexels-photo-29226620/free-photo-of-professional-plumber-installing-a-radiator-pipe.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Kombi ve radyatör montajı">
+        <img src="assets/images/photos/kombi-isitma.webp" alt="Kombi ve radyatör montajı" width="800" height="600" loading="lazy">
       </div>
       <div class="gallery-item reveal">
-        <img src="https://images.pexels.com/photos/16832204/pexels-photo-16832204/free-photo-of-gas-meters-on-the-building-facade.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Doğalgaz sayaç uygulaması">
+        <img src="assets/images/photos/donusum.webp" alt="Doğalgaz sayaç uygulaması" width="800" height="600" loading="lazy">
       </div>
       <div class="gallery-item reveal">
-        <img src="https://images.pexels.com/photos/32588548/pexels-photo-32588548/free-photo-of-plumber-repairing-pipe-with-wrench-indoors.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Periyodik bakım çalışması">
+        <img src="assets/images/photos/bakim-servis.webp" alt="Periyodik bakım çalışması" width="800" height="600" loading="lazy">
       </div>
     </div>
     <div style="text-align:center; margin-top:40px;">

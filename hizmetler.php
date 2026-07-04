@@ -30,7 +30,7 @@ require __DIR__ . '/includes/data.php';
         <a href="<?php echo $whatsapp_link; ?>" target="_blank" rel="noopener" class="btn btn-whatsapp"><?php echo whatsapp_icon(); ?> WhatsApp'tan Sorun</a>
       </div>
       <div class="service-detail-image reveal">
-        <img src="<?php echo $service['image']; ?>" alt="<?php echo htmlspecialchars($service['title']); ?>">
+        <img src="<?php echo $service['image']; ?>" alt="<?php echo htmlspecialchars($service['title']); ?>" width="800" height="600" loading="lazy">
       </div>
     </div>
     <?php endforeach; ?>

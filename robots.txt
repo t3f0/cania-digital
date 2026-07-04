@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /docs/
+
+Sitemap: https://www.gundogdutesisat.com.tr/sitemap.xml

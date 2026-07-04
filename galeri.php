@@ -5,18 +5,18 @@ $current_page = "galeri";
 require __DIR__ . '/includes/header.php';
 
 $gallery_items = [
-    ['category' => 'ic-tesisat', 'label' => 'İç Tesisat', 'caption' => 'Doğalgaz iç tesisat borulama çalışması', 'image' => 'https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'ic-tesisat', 'label' => 'İç Tesisat', 'caption' => 'Kolon hattı boru döşeme çalışması', 'image' => 'https://images.pexels.com/photos/27354191/pexels-photo-27354191/free-photo-of-welder-s-job.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'ic-tesisat', 'label' => 'İç Tesisat', 'caption' => 'İç tesisat bağlantı noktası uygulaması', 'image' => 'https://images.pexels.com/photos/16509869/pexels-photo-16509869/free-photo-of-close-up-of-man-using-a-spanner.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'kombi', 'label' => 'Kombi Montaj', 'caption' => 'Kombi ve radyatör bağlantı montajı', 'image' => 'https://images.pexels.com/photos/29226620/pexels-photo-29226620/free-photo-of-professional-plumber-installing-a-radiator-pipe.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'kombi', 'label' => 'Kombi Montaj', 'caption' => 'Isıtma sistemi bakım çalışması', 'image' => 'https://images.pexels.com/photos/34938442/pexels-photo-34938442/free-photo-of-technician-maintaining-heating-system-in-workshop.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'kombi', 'label' => 'Kombi Montaj', 'caption' => 'Isıtma sistemi onarım çalışması', 'image' => 'https://images.pexels.com/photos/34938439/pexels-photo-34938439/free-photo-of-technician-repairing-heating-system-in-workshop.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'donusum', 'label' => 'Dönüşüm', 'caption' => 'Doğalgaz sayaç uygulaması', 'image' => 'https://images.pexels.com/photos/16832204/pexels-photo-16832204/free-photo-of-gas-meters-on-the-building-facade.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'donusum', 'label' => 'Dönüşüm', 'caption' => 'Sayaç kutusu montajı', 'image' => 'https://images.pexels.com/photos/26777168/pexels-photo-26777168/free-photo-of-meter-box-in-wall-niche.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'donusum', 'label' => 'Dönüşüm', 'caption' => 'Bina cephesi gaz hattı uygulaması', 'image' => 'https://images.pexels.com/photos/16039791/pexels-photo-16039791/free-photo-of-pipes-and-gas-meter-painted-in-the-color-of-the-house.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'bakim', 'label' => 'Bakım', 'caption' => 'Periyodik bakım ve anahtar kontrolü', 'image' => 'https://images.pexels.com/photos/32588548/pexels-photo-32588548/free-photo-of-plumber-repairing-pipe-with-wrench-indoors.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'bakim', 'label' => 'Bakım', 'caption' => 'Kaynak ve boru birleşim kontrolü', 'image' => 'https://images.pexels.com/photos/27354192/pexels-photo-27354192/free-photo-of-welder-s-job.jpeg?auto=compress&cs=tinysrgb&w=900'],
-    ['category' => 'bakim', 'label' => 'Bakım', 'caption' => 'Tesisat güvenlik kontrolü', 'image' => 'https://images.pexels.com/photos/16442684/pexels-photo-16442684/free-photo-of-water-protection-pros-poland-coat-aquaproof-vision-fabric-lightweight-waterproof-and-flexible-fitted-with-reflective-tapes-to-increase-worker-visibility-knee-length-visibility-class-3.jpeg?auto=compress&cs=tinysrgb&w=900'],
+    ['category' => 'ic-tesisat', 'label' => 'İç Tesisat', 'caption' => 'Doğalgaz iç tesisat borulama çalışması', 'image' => 'assets/images/photos/ic-tesisat.webp'],
+    ['category' => 'ic-tesisat', 'label' => 'İç Tesisat', 'caption' => 'Kolon hattı boru döşeme çalışması', 'image' => 'assets/images/photos/ic-tesisat-2.webp'],
+    ['category' => 'ic-tesisat', 'label' => 'İç Tesisat', 'caption' => 'İç tesisat bağlantı noktası uygulaması', 'image' => 'assets/images/photos/ic-tesisat-3.webp'],
+    ['category' => 'kombi', 'label' => 'Kombi Montaj', 'caption' => 'Kombi ve radyatör bağlantı montajı', 'image' => 'assets/images/photos/kombi-isitma.webp'],
+    ['category' => 'kombi', 'label' => 'Kombi Montaj', 'caption' => 'Isıtma sistemi bakım çalışması', 'image' => 'assets/images/photos/teknisyen-bakim.webp'],
+    ['category' => 'kombi', 'label' => 'Kombi Montaj', 'caption' => 'Isıtma sistemi onarım çalışması', 'image' => 'assets/images/photos/kombi-3.webp'],
+    ['category' => 'donusum', 'label' => 'Dönüşüm', 'caption' => 'Doğalgaz sayaç uygulaması', 'image' => 'assets/images/photos/donusum.webp'],
+    ['category' => 'donusum', 'label' => 'Dönüşüm', 'caption' => 'Sayaç kutusu montajı', 'image' => 'assets/images/photos/donusum-2.webp'],
+    ['category' => 'donusum', 'label' => 'Dönüşüm', 'caption' => 'Bina cephesi gaz hattı uygulaması', 'image' => 'assets/images/photos/donusum-3.webp'],
+    ['category' => 'bakim', 'label' => 'Bakım', 'caption' => 'Periyodik bakım ve anahtar kontrolü', 'image' => 'assets/images/photos/bakim-servis.webp'],
+    ['category' => 'bakim', 'label' => 'Bakım', 'caption' => 'Kaynak ve boru birleşim kontrolü', 'image' => 'assets/images/photos/bakim-2.webp'],
+    ['category' => 'bakim', 'label' => 'Bakım', 'caption' => 'Tesisat güvenlik kontrolü', 'image' => 'assets/images/photos/bakim-3.webp'],
 ];
 
 $filters = [
@@ -47,7 +47,7 @@ $filters = [
     <div class="gallery-grid">
       <?php foreach ($gallery_items as $item): ?>
       <div class="gallery-item reveal" data-category="<?php echo $item['category']; ?>">
-        <img src="<?php echo $item['image']; ?>" alt="<?php echo htmlspecialchars($item['caption']); ?>">
+        <img src="<?php echo $item['image']; ?>" alt="<?php echo htmlspecialchars($item['caption']); ?>" width="800" height="600" loading="lazy">
         <div class="gallery-item-caption"><?php echo htmlspecialchars($item['caption']); ?></div>
       </div>
       <?php endforeach; ?>

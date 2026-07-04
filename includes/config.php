@@ -1,4 +1,7 @@
 <?php
+// TODO: replace with the real production domain before going live (also update robots.txt and sitemap.xml).
+$site_url = "https://www.gundogdutesisat.com.tr";
+
 $site_name = "Gündoğdu Tesisat Doğal Gaz Sistemleri";
 
 $phone_display = "0530 603 49 91";

@@ -22,7 +22,7 @@ require __DIR__ . '/includes/header.php';
         <a href="<?php echo $whatsapp_link; ?>" target="_blank" rel="noopener" class="btn btn-whatsapp"><?php echo whatsapp_icon(); ?> WhatsApp'tan Yaz</a>
       </div>
       <div class="about-intro-image reveal">
-        <img src="https://images.pexels.com/photos/34938442/pexels-photo-34938442/free-photo-of-technician-maintaining-heating-system-in-workshop.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Doğalgaz sistemi bakım çalışması">
+        <img src="assets/images/photos/teknisyen-bakim.webp" alt="Doğalgaz sistemi bakım çalışması" width="800" height="600" loading="lazy">
       </div>
     </div>
   </div>
