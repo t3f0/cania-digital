@@ -3,12 +3,12 @@ require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/icons.php';
 
 $nav_links = [
-    'index' => ['label' => 'Anasayfa', 'href' => '/index.php'],
-    'hizmetler' => ['label' => 'Hizmetlerimiz', 'href' => '/hizmetler.php'],
-    'bakim-bilgileri' => ['label' => 'Bakım Bilgileri', 'href' => '/bakim-bilgileri.php'],
-    'galeri' => ['label' => 'Galeri', 'href' => '/galeri.php'],
-    'hakkimizda' => ['label' => 'Hakkımızda', 'href' => '/hakkimizda.php'],
-    'iletisim' => ['label' => 'İletişim', 'href' => '/iletisim.php'],
+    'index' => ['label' => 'Anasayfa', 'href' => 'index.php'],
+    'hizmetler' => ['label' => 'Hizmetlerimiz', 'href' => 'hizmetler.php'],
+    'bakim-bilgileri' => ['label' => 'Bakım Bilgileri', 'href' => 'bakim-bilgileri.php'],
+    'galeri' => ['label' => 'Galeri', 'href' => 'galeri.php'],
+    'hakkimizda' => ['label' => 'Hakkımızda', 'href' => 'hakkimizda.php'],
+    'iletisim' => ['label' => 'İletişim', 'href' => 'iletisim.php'],
 ];
 ?>
 <!DOCTYPE html>
@@ -22,12 +22,12 @@ $nav_links = [
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="container site-header-inner">
-    <a href="/index.php" class="logo">
+    <a href="index.php" class="logo">
       <span class="logo-mark"><?php echo icon('logo'); ?></span>
       <span class="logo-text">Gündoğdu <strong>Tesisat</strong></span>
     </a>

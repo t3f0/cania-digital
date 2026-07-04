@@ -12,12 +12,12 @@
     <div class="footer-links">
       <h4>Sayfalar</h4>
       <ul>
-        <li><a href="/index.php">Anasayfa</a></li>
-        <li><a href="/hizmetler.php">Hizmetlerimiz</a></li>
-        <li><a href="/bakim-bilgileri.php">Bakım Bilgileri</a></li>
-        <li><a href="/galeri.php">Galeri</a></li>
-        <li><a href="/hakkimizda.php">Hakkımızda</a></li>
-        <li><a href="/iletisim.php">İletişim</a></li>
+        <li><a href="index.php">Anasayfa</a></li>
+        <li><a href="hizmetler.php">Hizmetlerimiz</a></li>
+        <li><a href="bakim-bilgileri.php">Bakım Bilgileri</a></li>
+        <li><a href="galeri.php">Galeri</a></li>
+        <li><a href="hakkimizda.php">Hakkımızda</a></li>
+        <li><a href="iletisim.php">İletişim</a></li>
       </ul>
     </div>
 
@@ -59,6 +59,6 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="/assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

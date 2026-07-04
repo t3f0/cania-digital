@@ -23,7 +23,7 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
     <p class="hero-subtitle">İç tesisat, kombi montajı, periyodik bakım ve doğalgaza dönüşüm hizmetlerinde uzman ekip. Çekmeköy ve çevresinde hızlı ve güvenli hizmet.</p>
     <div class="hero-actions">
       <a href="<?php echo $whatsapp_link; ?>" target="_blank" rel="noopener" class="btn btn-whatsapp"><?php echo whatsapp_icon(); ?> WhatsApp'tan Yaz</a>
-      <a href="/hizmetler.php" class="btn btn-outline">Hizmetlerimizi İncele</a>
+      <a href="hizmetler.php" class="btn btn-outline">Hizmetlerimizi İncele</a>
     </div>
     <ul class="hero-trust">
       <li><?php echo icon('shield'); ?> Güvenli Uygulama</li>
@@ -50,7 +50,7 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
           <div class="service-card-icon"><?php echo icon($service['icon']); ?></div>
           <h3><?php echo htmlspecialchars($service['title']); ?></h3>
           <p><?php echo htmlspecialchars($service['short']); ?></p>
-          <a href="/hizmetler.php#<?php echo $service['slug']; ?>" class="service-link">İncele →</a>
+          <a href="hizmetler.php#<?php echo $service['slug']; ?>" class="service-link">İncele →</a>
         </div>
       </div>
       <?php endforeach; ?>
@@ -101,7 +101,7 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
           <li><?php echo icon('check'); ?> Kış öncesi tesisatınızı kontrol ettirin</li>
           <li><?php echo icon('check'); ?> Gaz kokusu fark ederseniz hemen havalandırın ve bizi arayın</li>
         </ul>
-        <a href="/bakim-bilgileri.php" class="btn btn-outline-dark">Bakım Bilgilerini İncele</a>
+        <a href="bakim-bilgileri.php" class="btn btn-outline-dark">Bakım Bilgilerini İncele</a>
       </div>
       <div class="service-detail-image reveal">
         <img src="https://images.pexels.com/photos/34938442/pexels-photo-34938442/free-photo-of-technician-maintaining-heating-system-in-workshop.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Doğalgaz sistemi bakım çalışması">
@@ -131,7 +131,7 @@ $hero_words = ["Doğal", "Gazda", "Güvenilir", "Çözüm", "Ortağınız"];
       </div>
     </div>
     <div style="text-align:center; margin-top:40px;">
-      <a href="/galeri.php" class="btn btn-outline-dark">Tüm Galeriyi Gör</a>
+      <a href="galeri.php" class="btn btn-outline-dark">Tüm Galeriyi Gör</a>
     </div>
   </div>
 </section>
