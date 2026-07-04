@@ -1,5 +1,9 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# Gündoğdu Tesisat Doğal Gaz Sistemleri — Website
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+Plain PHP + HTML + CSS + JS site. No build step, no Node.js, no framework.
+
+- Shared markup lives in `includes/header.php` and `includes/footer.php`.
+- Contact data (phone, WhatsApp, address, maps links) lives only in `includes/config.php` — never hardcode it elsewhere.
+- Icons are inline SVGs rendered via `includes/icons.php`'s `icon()` and `whatsapp_icon()` helpers.
+- Styling is hand-written in `assets/css/style.css` (no preprocessor). JavaScript is hand-written in `assets/js/main.js` (no bundler). GSAP + ScrollTrigger load from cdnjs.
+- To run locally: `php -S localhost:8000` from the project root.
