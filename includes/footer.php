@@ -2,9 +2,8 @@
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-about">
-      <div class="logo">
-        <span class="logo-mark"><?php echo icon('logo'); ?></span>
-        <span class="logo-text">Gündoğdu <strong>Tesisat</strong></span>
+      <div class="footer-logo-badge">
+        <img src="assets/images/logo1.png" alt="Gündoğdu Doğalgaz Sistemleri" class="logo-img">
       </div>
       <p>Çekmeköy merkezli doğalgaz iç tesisat, kombi montajı, bakım ve dönüşüm hizmetleri.</p>
     </div>

@@ -151,6 +151,8 @@ main { padding-top: 76px; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.4fr; gap: 48px; padding: 72px 0 48px; }
 .footer-about .logo { color: var(--color-white); margin-bottom: 14px; }
 .footer-about p { line-height: 1.7; max-width: 320px; }
+.footer-logo-badge { display: inline-flex; background: var(--color-white); padding: 10px 16px; border-radius: var(--radius-md); margin-bottom: 16px; }
+.footer-logo-badge .logo-img { height: 34px; }
 .footer-links h4, .footer-contact h4 { color: var(--color-white); font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 18px; }
 .footer-links ul { display: flex; flex-direction: column; gap: 10px; }
 .footer-links a:hover { color: var(--color-white); }

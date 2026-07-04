@@ -28,7 +28,7 @@ $nav_links = [
 <header class="site-header">
   <div class="container site-header-inner">
     <a href="index.php" class="logo">
-      <img src="assets/images/logo.png" alt="Gündoğdu Doğalgaz Sistemleri" class="logo-img">
+      <img src="assets/images/logo1.png" alt="Gündoğdu Doğalgaz Sistemleri" class="logo-img">
     </a>
 
     <nav class="main-nav" id="main-nav">
