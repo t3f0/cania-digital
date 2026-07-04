@@ -18,7 +18,7 @@ $nav_links = [
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title><?php echo htmlspecialchars($page_title); ?> | <?php echo htmlspecialchars($site_name); ?></title>
 <meta name="description" content="<?php echo htmlspecialchars($page_description); ?>">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%2314609f'/%3E%3C/svg%3E">
+<link rel="icon" href="assets/images/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -28,8 +28,7 @@ $nav_links = [
 <header class="site-header">
   <div class="container site-header-inner">
     <a href="index.php" class="logo">
-      <span class="logo-mark"><?php echo icon('logo'); ?></span>
-      <span class="logo-text">Gündoğdu <strong>Tesisat</strong></span>
+      <img src="assets/images/logo.png" alt="Gündoğdu Doğalgaz Sistemleri" class="logo-img">
     </a>
 
     <nav class="main-nav" id="main-nav">

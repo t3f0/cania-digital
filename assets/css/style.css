@@ -88,6 +88,7 @@ button { font: inherit; cursor: pointer; }
 .logo-mark { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; background: var(--color-blue-600); color: var(--color-white); border-radius: 10px; }
 .logo-mark .icon { width: 22px; height: 22px; }
 .logo-text strong { color: var(--color-blue-600); }
+.logo-img { height: 52px; width: auto; display: block; }
 .nav-list { display: flex; align-items: center; gap: 28px; }
 .nav-link { font-size: 15px; font-weight: 500; color: var(--color-gray-700); position: relative; padding: 6px 0; transition: color 0.2s; }
 .nav-link:hover, .nav-link.active { color: var(--color-blue-600); }
