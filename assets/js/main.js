@@ -36,4 +36,23 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
   }
+
+  var hero = document.querySelector('.hero');
+  if (hero && window.gsap) {
+    var heroTl = gsap.timeline({ delay: 0.2 });
+    heroTl
+      .from('.hero-badge', { y: 20, opacity: 0, duration: 0.6, ease: 'power3.out' })
+      .from('.hero-title .word', { y: 60, opacity: 0, duration: 0.9, stagger: 0.08, ease: 'power3.out' }, '-=0.3')
+      .from('.hero-subtitle', { y: 20, opacity: 0, duration: 0.7, ease: 'power3.out' }, '-=0.4')
+      .from('.hero-actions', { y: 20, opacity: 0, duration: 0.6, ease: 'power3.out' }, '-=0.4')
+      .from('.hero-trust li', { y: 16, opacity: 0, duration: 0.5, stagger: 0.08, ease: 'power3.out' }, '-=0.3');
+
+    if (window.ScrollTrigger) {
+      gsap.to('.hero-image img', {
+        y: 100,
+        ease: 'none',
+        scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true },
+      });
+    }
+  }
 });
